@@ -1,0 +1,8 @@
+{
+  "name": "zia-list-lint-api",
+  "version": "0.1.0",
+  "description": "Small HTTP API that cleans and de-duplicates URL lists for Zscaler ZIA custom URL categories.",
+  "homepage": "https://www.thecyberseal.com/services/zscaler",
+  "license": "MIT",
+  "private": true
+}
